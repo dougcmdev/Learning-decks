@@ -9,5 +9,6 @@ Todo esse contato com as pessoas que trabalhavam com os sistemas, essas relaçõ
 O tempo que economizavam por ter um sistema que preenchesse todos os dados da documentação numa velocidade nunca antes vista, ou terem o controle financeiro de pescadores em dia ou inadimplentes com a entidade facilitava e muito o trabalho de um todo. O que antes era totalmente manual, se tornou possivel em um _click_.
 Enfim, eu só queria trazer a tona um pouco da minha jornada.
 
-Espero que algo no meu perfil seja proveitoso para alguém
+Espero que algo no meu perfil seja proveitoso para alguém.
+
 **Abraços!**
